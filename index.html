@@ -39,7 +39,7 @@ main{max-width:1120px;margin:auto;padding:0 6vw}.topline{display:flex;justify-co
 .reveal{opacity:0;transform:translateY(48px) scale(.985);filter:blur(5px);transition:opacity 1.1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1),filter 1.1s ease}.reveal.visible{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}
 @media(max-width:720px){main{padding:0 22px}.hero{grid-template-columns:1fr;gap:48px;padding:65px 0}.portrait-wrap{justify-self:center;max-width:360px}.portrait{height:390px}.profile-grid{grid-template-columns:1fr;gap:28px}.discord{grid-template-columns:1fr}.discord-btn{justify-self:start}.section{padding:65px 0}.topline{font-size:8px}}
 
-/* A quiet, floating atmosphere */
+
 .ambient{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:2}
 .petal{position:absolute;top:-12vh;left:var(--x);width:var(--w);height:var(--h);border-radius:85% 10% 85% 10%;background:linear-gradient(145deg,#fffefa 0%,#d8c7df 55%,#bbaac8 100%);filter:drop-shadow(0 3px 5px #86728d55);opacity:0;transform:rotate(var(--rot));animation:petalFall var(--dur) linear var(--delay) infinite}
 .petal:after{content:"";position:absolute;width:1px;height:75%;background:#aaa0b588;left:50%;top:12%;transform:rotate(20deg)}
@@ -64,7 +64,7 @@ main{position:relative;z-index:3}
 @media(max-width:720px){.discord-actions{gap:8px}.discord-btn{font-size:8px;padding:11px 13px}.secret-writing{font-size:24px}}
 @media(prefers-reduced-motion:reduce){.petal,.glow-orb{animation:none!important}.secret-writing:after{animation:none}}
 
-/* Layered moving background atmosphere */
+
 body{background:linear-gradient(135deg,#f7f4ee 0%,#f5f1ee 42%,#f1edf2 100%);background-attachment:fixed}
 body:after{content:"";position:fixed;inset:-20%;z-index:0;pointer-events:none;
   background:
@@ -87,7 +87,7 @@ body:after{content:"";position:fixed;inset:-20%;z-index:0;pointer-events:none;
 .ambient .glow-orb{opacity:.85}
 @media(max-width:720px){.petal{filter:drop-shadow(0 2px 4px #86728d66)}}
 
-/* ARZU — editorial / dreamy motion */
+
 :root{--lav:#a99ab3;--lav2:#d8cddd;--plum:#796b83}
 body{background:linear-gradient(125deg,#f8f5ef 0%,#f4f0ed 36%,#f1edf3 72%,#f8f5ef 100%);background-size:220% 220%;animation:paperFlow 24s ease infinite}
 @keyframes paperFlow{0%,100%{background-position:0% 45%}50%{background-position:100% 55%}}
